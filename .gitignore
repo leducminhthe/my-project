@@ -1,0 +1,66 @@
+# ===============================
+# 1. Node / Dependencies
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# lockfile (nếu bạn dùng 1 loại thì bỏ loại khác)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ===============================
+# 2. Build Output
+# ===============================
+dist/
+build/
+.temp/
+.cache/
+
+# ===============================
+# 3. Environment Files
+# ⚠️ Không push file .env lên git vì có thể chứa API key, secret
+# ===============================
+.env
+.env.*
+!.env.example     # Giữ lại file mẫu nếu có
+
+# ===============================
+# 4. Editor & IDE
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===============================
+# 5. System / OS
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# 6. Test / Coverage
+# ===============================
+coverage/
+*.lcov
+
+# ===============================
+# 7. Logs
+# ===============================
+logs/
+*.log
+
+# ===============================
+# 8. TypeScript
+# ===============================
+*.tsbuildinfo
+
+# ===============================
+# 9. Misc
+# ===============================
+*.local
+*.tmp
